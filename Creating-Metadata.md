@@ -13,14 +13,7 @@ Search for `XSLT Transformation`
 * use the `FGDC Plus.xsl` in the XSLT input
 * point the output file to the `/Documentation` directory in the Stream cat path above
 
-Now, with the `.html` file created, there are a couple of things left to do.
-
-#### Replace Glossary of Terms line
-Open the output `.html` file, and search (ctrl + f) for `Glossary of Terms` which is located in the Astract and replace the entire line with the following text:
-
-`</pre></div><div> class="md"><b>Glossary of Terms: <b><pre id="fixvalue">`
-
-save and close.
+Now, with the `.html` file created, there is one thing left to do.
 
 #### Open in browser and save the file, replacing the original edited output
 
