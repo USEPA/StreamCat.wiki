@@ -13,5 +13,9 @@ the CSV's from Allocation are here:
 and the final tables are here:
 
 `L:\Priv\CORFiles\Geospatial_Library_Projects\StreamCat\FTP_Staging\HydroRegions\NLCD Archive`
+`L:\Priv\CORFiles\Geospatial_Library_Projects\StreamCat\FTP_Staging\States\NLCD Archive`
 
-Zipfiles and State files have been deleted, but can be simply remade if needed.
+Zipfiles are located here:
+
+`L:\Priv\CORFiles\Geospatial_Library_Projects\StreamCat\FTP_Staging\HydroRegions\zips\NLCD Archive`
+`L:\Priv\CORFiles\Geospatial_Library_Projects\StreamCat\FTP_Staging\States\zips\NLCD Archive`
