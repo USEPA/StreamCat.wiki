@@ -1,6 +1,6 @@
 ## Description of how MTBS data was prepared for processing
 
-The MTBS fire perimeter shapefile was converted to raster using GDAL and selecting out each year specifically to create the QAComplete raster for processing in StreamCat. 
+The MTBS fire perimeter shapefile was converted to raster using GDAL and selecting out each year specifically to create the QAComplete raster for processing in StreamCat. Prior to this the `FILL_BIN` attribute was added and set to `1` for all rows.
 
 ```
 	gdal_rasterize \
