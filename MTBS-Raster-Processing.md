@@ -17,7 +17,7 @@ The MTBS fire perimeter shapefile was converted to raster using GDAL and selecti
 		L:/Priv/CORFiles/Geospatial_Library_Projects/StreamCat/LandscapeRasters/QAComplete/MTBS_2018.tif
 ```
 
-#### The BurnMosaics used for processing MTBS_Severity use raster math with the landmask.tif raster that we use in `LandscapeRasters/QAComplete/Masks` to maintain that NoData values exist only outside of the bounds of the conterminous US. For this we have used the RasterCalculator tool in ArcMap. Here is the equation for the year 2018. This will retain the positive values in the original download and burn a 0 value for any cell that lies within the conterminous US.
+#### The BurnMosaics used for processing MTBS_Severity use raster math with the landmask.tif raster that we use in `LandscapeRasters/QAComplete/Masks` to maintain that NoData values exist only outside of the bounds of the conterminous US. For this we have used the RasterCalculator tool in ArcMap. Here is the equation for the year 2018. This will retain the positive values in the original download and burn a 0 value for any cell that lies within the conterminous US. The CopyRaster tool was then used to convert the result of this RasterCalculator from 16-bit data type down to 8-bit.
 
 ```
 (Con(IsNull("land_mask.tif"),255, "land_mask.tif") & Con("land_mask.tif" == 1, 0)) + Con(IsNull("mtbs_CONUS_2018.tif"),0,"mtbs_CONUS_2018.tif")
