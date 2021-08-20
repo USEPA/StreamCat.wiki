@@ -1,6 +1,7 @@
 ### Table of sources
 
 <!-- IMPORTANT: The header above acts as a link to the top of the page. -->
+<!-- It is impossible to get a link to open in a new tab i.e. "target=_blank". -->
 
 | MetricName      | MetricName      | MetricName      |
 | :---:           | :---:           | :---:           |
@@ -9,10 +10,6 @@
 | [MTBS](#MTBS)   | [MTBS](#MTBS)   | [MTBS](#MTBS)   |
 | [PERMH](#PERMH) | [PERMH](#PERMH) | [PERMH](#PERMH) |
 
-* [NLCD](#NLCD)
-* [BFI](#BFI)
-* [MTBS](#MTBS)
-* [PERMH](#PERMH)
 
 "There is no one who loves pain itself, who seeks after it and wants to have it, simply because it is pain..."
 
@@ -40,13 +37,13 @@ Quisque facilisis vulputate faucibus. Suspendisse potenti. Ut nec augue non ex b
 
 ### NLCD
 
-[link to nlcd data](https://www.mrlc.gov/)
+[Download the NLCD](https://www.mrlc.gov/ "use CTRL/CMD + click to open in new tab")
 
 The following bash script shows the way that the originally downloaded `.img` files from the nlcd were projected into `EPSG:5070` with considerations for `nodata`.
 
 ```
-PROJ4="+proj=aea +lat_1=29.5 +lat_2=45.5 +lat_0=23 +lon_0=-96 +x_0=0\$
-         +y_0=0 +ellps=GRS80 +datum=NAD83 +units=m +no_defs"$
+PROJ4="+proj=aea +lat_1=29.5 +lat_2=45.5 +lat_0=23 +lon_0=-96 +x_0=0\
+         +y_0=0 +ellps=GRS80 +datum=NAD83 +units=m +no_defs"
 gdal_translate \
 	-a_srs "$PROJ4" \
 	-a_nodata 0.0 \
