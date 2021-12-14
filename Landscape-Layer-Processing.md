@@ -14,7 +14,7 @@
 
 | MetricName      | MetricName      | MetricName      |
 | :---:           | :---:           | :---:           |
-| [NLCD](#NLCD)   | [NLCD](#NLCD)   | [NLCD](#NLCD)   |
+| [NLCD](#NLCD)   | [EPA_FRS](#EPA_FRS)   | [NLCD](#NLCD)   |
 | [BFI](#BFI)     | [BFI](#BFI)     | [BFI](#BFI)     |
 | [MTBS](#MTBS)   | [MTBS](#MTBS)   | [MTBS](#MTBS)   |
 | [PERMH](#PERMH) | [PERMH](#PERMH) | [PERMH](#PERMH) |
@@ -117,6 +117,21 @@ projectRaster 2001 2004 2006 2008 2011 2013 2016 2019
 ```
 
 [Back to top](#table-of-sources)
+
+## EPA_FRS
+
+[Download EPA_FRS](https://www.epa.gov/frs/geospatial-data-download-service)
+
+### Description of how EPA_FRS data was prepared for processing
+
+The Facitlity Registry Service geodatabase was downloaded into our OriginalDownloads folder and the following layers were exported into QAComplete as point files projected into EPSG:5070:
+
+    * NPDES_Major
+    * Superfund (labelled SEMS in GDB)
+    * TRI
+
+[Back to top](#table-of-sources)
+
 
 ## PERMH
 
