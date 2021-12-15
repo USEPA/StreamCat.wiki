@@ -122,8 +122,6 @@ projectRaster 2001 2004 2006 2008 2011 2013 2016 2019
 
 [Download EPA_FRS](https://www.epa.gov/frs/geospatial-data-download-service)
 
-### Description of how EPA_FRS data was prepared for processing
-
 The Facitlity Registry Service geodatabase was downloaded into our OriginalDownloads folder and the following layers were exported into QAComplete as point files projected into EPSG:5070:
 
     * NPDES_Major
