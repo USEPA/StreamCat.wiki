@@ -1,7 +1,7 @@
 ## How to create metadata for new StreamCat layers
 
-####  Create/Edit from template
-Access the [EPA Open Data Metadata Editor] (https://edg.epa.gov/epa-open-data-metadata-editor/)
+####  Create/Edit from Template
+Access the [EPA Open Data Metadata Editor](https://edg.epa.gov/epa-open-data-metadata-editor/)
 Make sure to sign in with your EPA credentials before filling out the templated editor.
 
 ####  Submitting Metadata in Editor
