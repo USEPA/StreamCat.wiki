@@ -15,9 +15,9 @@
 | MetricName            | MetricName            | MetricName            | Metric Name           |
 | :---:                 | :---:                 | :---:                 | :---:                 |
 | [NLCD](#NLCD)         | [EPA_FRS](#EPA_FRS)   | [AgDrain](#AgDrain)   |  [BDH](#BDH)          |
-| [BFI](#BFI)           | [AgMidHiSlopes](#AgMidHiSlopes)| [Agricultural Nitrogen](#Agricultural Nitrogen) |  [Aquifers](#Aquifers)  |
-| [Bedrock_perm](#Bedrock_perm)| [MTBS](#MTBS)         | [](#)         |                       |
-| [](#)       | [PERMH](#)       | [PERMH](#PERMH)       |                       |
+| [BFI](#BFI)           | [AgMidHiSlopes](#AgMidHiSlopes)| [Ag_N](#Ag_N) |[Aquifers](#Aquifers)|
+| [Bedrock_perm](#Bedrock_perm)| [MTBS](#MTBS) | [Canadl_Density](#Canal_Density)| [Coal_Mines](#Coal_Mines)|
+| [Dams](#Dams)       | [PERMH](#)       | [Elevation](#Elevation)      | [Fire_Perimeters](#Fire_Perimeters)
                                                                         
 
 ### NLCD
@@ -54,26 +54,65 @@ gdal_translate \
 
 [Back to top](#table-of-sources)
 
-###AgDrain
+### AgDrain
 
 #source not located
 
 [Back to top](#table-of-sources)
 
-###AgMidHiSlopes
+### AgMidHiSlopes
 
-#Source is NA-made in house
+Source is NA-made in house
+
 [Back to top](#table-of-sources)
 
-###Agricultural Nitrogen
+### Ag_N
 
 #Source not located
+
 [Back to top](#table-of-sources)
 
-###Aquifers
+### Aquifers
 
 #Source not located
+
 [Back to top](#table-of-sources)
+
+### Bedrock_perm
+
+#Source not located
+
+[Back to top](#table-of-sources)
+
+### Canal_Density
+
+#Source not located
+
+[Back to top](#table-of-sources)
+
+### Coal_Mines
+
+ [Link to data](http://ncrdspublic.er.usgs.gov/ncrds_data/)
+ 
+ [Back to top](#table-of-sources)
+ 
+### Dams
+
+National inventory of dams. US Army Corps of Engineers, Washington, DC.  (Available from: http://geo.usace.army.mil/pgis/f?p=397:1:0:) We used modified NID shapefile (NID download from  Army Corps in August 2010) and modified by Jeff Simley (head of NHD program).  Sites were modified to have their locations verified on NHDPlus stream reaches
+
+[Downloaded from](ftp://ftpext.usgs.gov/pub/er/va/reston/NAWQA_ENS/GIS_DATA/dams/) 
+
+### Elevation
+
+#Source not located
+
+[Back to top](#table-of-sources)
+
+### Fire_Perimeters
+
+[Link to data](https://www.sciencebase.gov/catalog/folder/4f4e4767e4b07f02db47e0af)
+
+
 
 ### MTBS
 
