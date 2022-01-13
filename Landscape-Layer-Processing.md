@@ -16,9 +16,13 @@
 | :---:                 | :---:                 | :---:                 | :---:                 |
 | [NLCD](#NLCD)         | [EPA_FRS](#EPA_FRS)   | [AgDrain](#AgDrain)   |  [BDH](#BDH)          |
 | [BFI](#BFI)           | [AgMidHiSlopes](#AgMidHiSlopes)| [Ag_N](#Ag_N) |[Aquifers](#Aquifers)|
-| [Bedrock_perm](#Bedrock_perm)| [MTBS](#MTBS) | [Canadl_Density](#Canal_Density)| [Coal_Mines](#Coal_Mines)|
+| [Bedrock_perm](#Bedrock_perm)| [MTBS](#MTBS) | [Canal_Density](#Canal_Density)| [Coal_Mines](#Coal_Mines)|
 | [Dams](#Dams)       | [PERMH](#)       | [Elevation](#Elevation)      | [Fire_Perimeters](#Fire_Perimeters)
-                                                                        
+| [Flow](#Flow)| [Forest_Loss](#Forest_Loss) | [GeoChemPhys](#GeoChemPhys) | [Impervious_Surfaces](#Impervious_Surfaces)  |
+| [Kffact](#Kffact)  | [Lithology](#Lithology)  | [Mines](#Mines)  | [MODIS_irrigAg](#MODIS_irrigAg)  |                                                                      
+| [NABD](#NABD)  | [NADP](#NADP)  | [NonAgIntodManagVeg](#NonAgIntodManagVeg)  | [Pestic97](#Pestic97)  |
+| [PERMH](#PERMH)  | [PointN](#PointN)  | [Precip_Minus_EVT](#Precip_Minus_EVT)  | [PRISM](#PRISM)  |
+
 
 ### NLCD
 
@@ -68,6 +72,8 @@ Source is NA-made in house
 
 ### Ag_N
 
+Agricultural Nitrogen
+
 #Source not located
 
 [Back to top](#table-of-sources)
@@ -92,15 +98,15 @@ Source is NA-made in house
 
 ### Coal_Mines
 
- [Link to data](http://ncrdspublic.er.usgs.gov/ncrds_data/)
+[Download Coal Mines](http://ncrdspublic.er.usgs.gov/ncrds_data/)
  
- [Back to top](#table-of-sources)
+[Back to top](#table-of-sources)
  
 ### Dams
 
 National inventory of dams. US Army Corps of Engineers, Washington, DC.  (Available from: http://geo.usace.army.mil/pgis/f?p=397:1:0:) We used modified NID shapefile (NID download from  Army Corps in August 2010) and modified by Jeff Simley (head of NHD program).  Sites were modified to have their locations verified on NHDPlus stream reaches
 
-[Downloaded from](ftp://ftpext.usgs.gov/pub/er/va/reston/NAWQA_ENS/GIS_DATA/dams/) 
+[Data downloaded from here](ftp://ftpext.usgs.gov/pub/er/va/reston/NAWQA_ENS/GIS_DATA/dams/) 
 
 ### Elevation
 
@@ -110,9 +116,111 @@ National inventory of dams. US Army Corps of Engineers, Washington, DC.  (Availa
 
 ### Fire_Perimeters
 
+#Source not located.
+
+[Back to top](#table-of-sources)
+
+### Flow
+Flow Metrics
+#Source not located
+
+[Back to top](#table-of-sources)
+
+### Forest_Loss
+
+Percent Forest loss to fire.
+
 [Link to data](https://www.sciencebase.gov/catalog/folder/4f4e4767e4b07f02db47e0af)
 
+[Back to top](#table-of-sources)
 
+### GeoChemPhys
+
+Dataset consists of individual rasters, each describing a separate geochemical or geophysical attribute.
+
+[Link to data](https://www.sciencebase.gov/catalog/item/53481333e4b06f6ce034aae7)
+
+[Back to top](#table-of-sources)
+
+### Impervious_Surfaces
+
+#Source did not exist, linked to mrlc site.
+
+[Link to source](https://www.mrlc.gov/)
+
+[Back to top](#table-of-sources)
+
+### Kffact
+
+[Link to data](http://www.soilinfo.psu.edu/index.cgi?soil_data&conus&data_cov&k&methods)
+
+[Back to top](#table-of-sources)
+
+### Lithology
+
+[Link to data](	http://rmgsc.cr.usgs.gov/ecosystems/usa.shtml)
+
+[Back to top](#table-of-sources)
+
+### Mines
+
+[Link to data](http://tin.er.usgs.gov/mineplant/)
+
+[Back to top](#table-of-sources)
+
+### MODIS_irrigAg
+
+[Link to data](https://www.usgs.gov/data/moderate-resolution-imaging-spectroradiometer-modis-irrigated-agriculture-datasets)
+
+[Back to top](#table-of-sources)
+
+### NABD
+
+[Link to data](https://www.sciencebase.gov/catalog/item/512cf142e4b0855fde669828 https://www.sciencebase.gov/catalog/file/get/512cf142e4b0855fde669828)
+
+[Back to top](#table-of-sources)
+
+### NADP
+
+[Link to data](	http://nadp.sws.uiuc.edu/ntn/annualmapsByYear.aspx)
+
+[Back to top](#table-of-sources)
+
+### NonAgIntodManagVeg
+
+#Source not located
+
+[Back to top](#table-of-sources)
+
+### Pestic97
+
+[Link to data](http://water.usgs.gov/GIS/metadata/usgswrd/XML/agpest97grd.xml )
+
+[Back to top](#table-of-sources)
+
+### PERMH
+
+#No source located
+
+[Back to top](#table-of-sources)
+
+### PointN
+
+#No source located
+
+[Back to top](#table-of-sources)
+
+### Precip_Minus_EVT
+
+#No source located
+
+[Back to top](#table-of-sources)
+
+### PRISM
+
+[Link to data](https://prism.oregonstate.edu/recent/)
+
+[Back to top](#table-of-sources)
 
 ### MTBS
 
@@ -146,7 +254,7 @@ gdal_rasterize \
 
 ## BFI 
 
-[link to data](http://google.com)
+[Download BFI](http://water.usgs.gov/GIS/metadata/usgswrd/XML/bfi48grd.xml)
 
 
 ```
