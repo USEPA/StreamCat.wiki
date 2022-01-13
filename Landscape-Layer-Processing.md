@@ -22,6 +22,13 @@
 | [Kffact](#Kffact)  | [Lithology](#Lithology)  | [Mines](#Mines)  | [MODIS_irrigAg](#MODIS_irrigAg)  |                                                                      
 | [NABD](#NABD)  | [NADP](#NADP)  | [NonAgIntodManagVeg](#NonAgIntodManagVeg)  | [Pestic97](#Pestic97)  |
 | [PERMH](#PERMH)  | [PointN](#PointN)  | [Precip_Minus_EVT](#Precip_Minus_EVT)  | [PRISM](#PRISM)  |
+| [Compton_Phos_Inputs](#Compton_Phos_Inputs)  | [fstfrz](#fstfrz)  | [geol_reedbush](#geol_reedbush)  | [lstfrz](#lstfrz)  |
+| [pmax](#pmax)  | [pmin](#pmin)  | [PSUMPY_2008](#PSUMPY_2008)  | [PsumWs](#PsumWs)  |
+| [RoadDensity](#RoadDensity)  | [RoadStreamCrossing](#RoadStreamCrossing)  | [RockN](#RockN)  | [Runoff](#Runoff)  |
+| [Septic](#Septic)  | [STATSGO](#STATSGO)  | [sw_flux](#sw_flux)  | [TDEP](#TDEP)  |
+|
+
+
 
 
 ### NLCD
@@ -66,6 +73,8 @@ gdal_translate \
 
 ### AgMidHiSlopes
 
+% of the local catchment (Cat), and upstream watershed (Ws) classified as agriculture (NLCD classes 81 and 82) occurring on slopes ≥10%. Derived from the intersection of midslope_mask.tif with nlcd2006.tif
+
 Source is NA-made in house
 
 [Back to top](#table-of-sources)
@@ -92,11 +101,15 @@ Agricultural Nitrogen
 
 ### Canal_Density
 
+Density of NHDPlus line features classified as canal, ditch, or pipeline within the local catchment (Cat) and upstream watershed (Ws). 
+
 #Source not located
 
 [Back to top](#table-of-sources)
 
 ### Coal_Mines
+
+Density of georeferenced coal mine sites (USTRAT.shp) within the local catchment (Cat) and upstream watershed (Ws).
 
 [Download Coal Mines](http://ncrdspublic.er.usgs.gov/ncrds_data/)
  
@@ -104,11 +117,14 @@ Agricultural Nitrogen
  
 ### Dams
 
-National inventory of dams. US Army Corps of Engineers, Washington, DC.  (Available from: http://geo.usace.army.mil/pgis/f?p=397:1:0:) We used modified NID shapefile (NID download from  Army Corps in August 2010) and modified by Jeff Simley (head of NHD program).  Sites were modified to have their locations verified on NHDPlus stream reaches
+Density of georeferenced dams within the local catchment (Cat) and upstream watershed (Ws).
 
+From source: "National inventory of dams. US Army Corps of Engineers, Washington, DC.  (Available from: http://geo.usace.army.mil/pgis/f?p=397:1:0:) We used modified NID shapefile (NID download from  Army Corps in August 2010) and modified by Jeff Simley (head of NHD program).  Sites were modified to have their locations verified on NHDPlus stream reaches"
 [Data downloaded from here](ftp://ftpext.usgs.gov/pub/er/va/reston/NAWQA_ENS/GIS_DATA/dams/) 
 
 ### Elevation
+
+GIS raster of elevation values. Obtained from the NHDPlusV2 snapshot of the National Elevation Datasets (NED). Data are distributed through NHDPlusV2 website by HydroRegion.
 
 #Source not located
 
@@ -144,6 +160,8 @@ Dataset consists of individual rasters, each describing a separate geochemical o
 
 ### Impervious_Surfaces
 
+Raster from the 2006 National Land Cover Dataset of the % of each 30-m pixel that is composed of impervious anthropogenic materials (e.g., parking surfaces, roads, building roofs). 
+
 #Source did not exist, linked to mrlc site.
 
 [Link to source](https://www.mrlc.gov/)
@@ -152,17 +170,23 @@ Dataset consists of individual rasters, each describing a separate geochemical o
 
 ### Kffact
 
+Raster of mean surface soil erodibility factors (KFFACT) 
+
 [Link to data](http://www.soilinfo.psu.edu/index.cgi?soil_data&conus&data_cov&k&methods)
 
 [Back to top](#table-of-sources)
 
 ### Lithology
 
+ GIS raster of 18 surficial lithology material classes for the conterminous USA that were derived based on the "texture, internal structure, thickness, and environment of deposition or formation of materials" (see http://rmgsc.cr.usgs.gov/ecosystems/usa.shtml)
+ 
 [Link to data](	http://rmgsc.cr.usgs.gov/ecosystems/usa.shtml)
 
 [Back to top](#table-of-sources)
 
 ### Mines
+
+Shapefile of georeferenced locations (points) of mines and mineral plants in the USA that were considered active in 2003.
 
 [Link to data](http://tin.er.usgs.gov/mineplant/)
 
@@ -176,23 +200,32 @@ Dataset consists of individual rasters, each describing a separate geochemical o
 
 ### NABD
 
+Shapefile of the National Anthropogenic Barrier Dataset - Screened/cleaned version of the National Inventory of Dams (NID) that removed dams that have been decommissioned and duplicate records at state boundaries - The dataset contains two measures of reservoir volume: NID_stor and Norm_stor. The US Army Corps of Engineers defines these fields respectively as the maximum and typical volumes stored within reservoirs. The original volume units (acre-feet) were converted to cubic meters (acre-feet * 1233.48).
+
 [Link to data](https://www.sciencebase.gov/catalog/item/512cf142e4b0855fde669828 https://www.sciencebase.gov/catalog/file/get/512cf142e4b0855fde669828)
 
 [Back to top](#table-of-sources)
 
 ### NADP
 
-[Link to data](	http://nadp.sws.uiuc.edu/ntn/annualmapsByYear.aspx)
+National Atmospheric Deposition Program National Trends Network (NADP)
+
+[Link to data](http://nadp.sws.uiuc.edu/ntn/annualmapsByYear.aspx)
 
 [Back to top](#table-of-sources)
 
 ### NonAgIntodManagVeg
 
-#Source not located
+Nonnative vegetation landcover type reclassed from LANDFIRE Existing Vegetation Type (EVT), within catchment (Cat) and upstream watershed (Ws). 
+
+#Source [broken](https://landfire.gov/NationalProductDescriptions22.php)
 
 [Back to top](#table-of-sources)
 
 ### Pestic97
+
+Sum of 219 major pesticide compounds allocated to agricultural land within each USA county. Although this dataset is referenced to 1997, it generally represents
+a composite of estimated pesticide use during the mid to late 1990s.Derived from USGS grids available from: http://water.usgs.gov/GIS/metadata/usgswrd/XML/agpest97grd.xml.
 
 [Link to data](http://water.usgs.gov/GIS/metadata/usgswrd/XML/agpest97grd.xml )
 
@@ -221,6 +254,114 @@ Dataset consists of individual rasters, each describing a separate geochemical o
 [Link to data](https://prism.oregonstate.edu/recent/)
 
 [Back to top](#table-of-sources)
+
+### Compton_Phos_Inputs
+
+#No source located.
+
+[Back to top](#table-of-sources)
+
+### fstfrz
+
+#No source located.
+
+[Back to top](#table-of-sources)
+
+### geol_reedbush
+
+#No source located.
+
+[Back to top](#table-of-sources)
+
+### lstfrz
+
+#No source located.
+
+[Back to top](#table-of-sources)
+
+### pmax
+
+#No source located.
+
+[Back to top](#table-of-sources)
+
+### pmin
+
+#No source located.
+
+[Back to top](#table-of-sources)
+
+### PSUMPY_2008
+
+#No source located.
+
+[Back to top](#table-of-sources)
+
+### PsumWs
+
+#No source located.
+
+[Back to top](#table-of-sources)
+
+### RoadDensity
+
+Raster of road density calculated using 2010 Census Tiger Line files and the ArcGIS Line Density tool
+
+#I was unable to access source
+[Link to data](ftp2.census.gov/geo/pvs/tiger2010st/)
+
+[Back to top](#table-of-sources)
+
+### RoadStreamCrossing
+
+A binary raster of road and stream intersections, where 1 = intersection and 0 = no intersection. This raster was provided by James Falcone of the USGS
+Source is NA - Made in house.
+
+[Back to top](#table-of-sources)
+
+### RockN
+
+#No source located.
+
+[Back to top](#table-of-sources)
+
+### Runoff
+
+Raster of estimated runoff between 1971-2000. This raster was provided by James Falcone of the USGS. For details on how the raster was developed see: McCabe GJ & Wolock DM (2011). Independent effects of temperature and precipitation on modeled runoff in the conterminous United States. Water Resources Research, W11522.
+
+Source is NA - Internal FTP from James Falcone of USGS
+
+[Back to top](#table-of-sources)
+
+### Septic
+
+#No source located.
+
+[Back to top](#table-of-sources)
+
+### STATSGO
+
+State Soil Geographic Database - Mean of all clay, sand, perm, water table depth, organic matter (% by weight), depth to bedrock soils, and rock depth values within the local catchment (Cat) and upstream watershed (Ws).
+
+Source is NA - Internal FTP from James Falcone of USGS
+
+[Back to top](#table-of-sources)
+
+### sw_flux
+
+#No source located.
+
+[Back to top](#table-of-sources)
+
+### TDEP
+
+#No source located.
+
+[Back to top](#table-of-sources)
+
+
+
+
 
 ### MTBS
 
