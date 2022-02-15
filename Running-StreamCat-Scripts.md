@@ -1,6 +1,5 @@
 ## How to Run Scripts
 ### The scripts make use of 'control tables' to pass all the particular parameters to the three primary scripts: 
-+ [StreamCat_PreProcessing.py](https://github.com/USEPA/StreamCat/blob/master/StreamCat_PreProcessing.py)
 + [StreamCat.py](https://github.com/USEPA/StreamCat/blob/master/StreamCat.py)
 + [MakeFinalTables.py](https://github.com/USEPA/StreamCat/blob/master/StreamCat_functions.py).  
 
