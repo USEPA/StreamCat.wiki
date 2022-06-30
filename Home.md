@@ -5,15 +5,18 @@ Details on running StreamCat scripts are listed on the [Running-StreamCat-Script
              ** Getting Started**
 
 Programs:
-•	Python
-      o	   Specifically the GeoPandas package
-•	Spyder
-•	Git
-•	ArcPro
-Get Prepared
-•	Create a local file for working files.  This should be on the C:/ drive.
-•	Make copies of the NHD, StreamCat, and LakeCat repositories and store these into your local drive.
-      o	     This includes control tables and .py scripts needed for running metrics
-•	Read and understand the script for running metrics 
-•	Have the NHD mapped
+
+Python
+Specifically the GeoPandas package
+Spyder
+Git
+ArcPro
+
+Get Prepared:
+
+Create a local file for working files.  This should be on the C:/ drive.
+Make copies of the NHD, StreamCat, and LakeCat repositories and store these into your local drive.
+This includes control tables and .py scripts needed for running metrics
+Read and understand the script for running metrics 
+Have the NHD mapped
 
