@@ -15,7 +15,7 @@ Specific Python packages needed in the StreamCat code are listed in the StreamCa
 1.  Change directory to where you have downloaded the StreamCat.yml file:
      - for instance: cd C:/UserName/StreamCat
 2.  Use the .yml file to create a new environment
-     - conda create --name StreamCat --f StreamCat.yml
+     - conda create --name StreamCat --file StreamCat.yml
 
 **Local directories and files:**
 Create a local directory for your working files.  
