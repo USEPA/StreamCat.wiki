@@ -1,31 +1,21 @@
-Welcome to the StreamCat wiki!  Full details on StreamCat and datasets can be found on the [StreamCat ftp site](ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/StreamCat/WelcomePage.html).
+## Welcome 
+Welcome to the StreamCat wiki!  This wiki walks through details on getting your computer set up and then running the StreamCat code in this GitHub repository to generate StreamCat datasets. Full details on the StreamCat project and datasets can be found on the [EPA StreamCat website](https://www.epa.gov/national-aquatic-resource-surveys/streamcat-dataset).
 
-Details on running StreamCat scripts are listed on the [Running-StreamCat-Scripts](https://github.com/USEPA/StreamCat/wiki/2.-Running-StreamCat-Scripts) page on this wiki.
+Details on running the StreamCat scripts are described in the [Running-StreamCat-Scripts](https://github.com/USEPA/StreamCat/wiki/2.-Running-StreamCat-Scripts) page on this wiki.
 
 ## Getting Started
-
+Users will need the following programs installed in order to run the code in the StreamCat GitHub repository:
 
 **Programs:**
-
 Python
+ArcPro (used to run ZonalStatisticsAsTable and TabulateArea tools with arcpy)
 
-Specifically the GeoPandas package
 
-Spyder
 
-Git
+**Local directories and files:**
+Create a local directory for your working files.  
 
-ArcPro
+Make local copies of the [NHDPlusV2 hydrology data](https://www.epa.gov/waterdata/nhdplus-national-hydrography-dataset-plus) and the [StreamCat repository](https://github.com/USEPA/StreamCat.git) and store these in directories on your local machine.
 
-**Get Prepared:**
-
-Create a local file for working files.  This should be on the C:/ drive.
-
-Make copies of the NHD, StreamCat, and LakeCat repositories and store these into your local drive.
-
-This includes control tables and .py scripts needed for running metrics
-
-Read and understand the script for running metrics 
-
-Have the NHD mapped
+The StreamCat GitHub repository includes a control table, a configuration file,  and Python scripts needed for running metrics.
 
