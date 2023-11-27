@@ -7,15 +7,14 @@ Details on running the StreamCat scripts are described in the [Running StreamCat
 Users will need the following programs installed in order to run the code in the StreamCat GitHub repository:
 
 **Programs:**
-Python
-ArcPro (used to run ZonalStatisticsAsTable and TabulateArea tools with arcpy)
+Python, ArcPro (used to run ZonalStatisticsAsTable and TabulateArea tools with arcpy)
 
-Specific Python packages needed in the StreamCat code are listed in the StreamCat.yml in the StreamCat GitHub repository.  Users can use this .yml file to create an environment with the necessary Python libraries by running the following lines at a conda prompt:
+Specific Python packages needed in the StreamCat code are listed in the [StreamCat.yml](https://github.com/USEPA/StreamCat/blob/master/StreamCat.yml) in the StreamCat GitHub repository.  Users can use this .yml file to create an environment with the necessary Python libraries by running the following lines at a conda prompt:
 
-1.  Change directory to where you have downloaded the StreamCat.yml file:
+1.  Change directory to where you have downloaded the [StreamCat.yml](https://github.com/USEPA/StreamCat/blob/master/StreamCat.yml) file:
      - for instance: cd C:/UserName/StreamCat
 2.  Use the .yml file to create a new environment
-     - conda create --name StreamCat --file StreamCat.yml
+     - conda create --name StreamCat --file [StreamCat.yml](https://github.com/USEPA/StreamCat/blob/master/StreamCat.yml)
 
 **Local directories and files:**
 Create a local directory for your working files.  
