@@ -1,7 +1,7 @@
 ## Welcome 
 Welcome to the StreamCat wiki!  This wiki walks through details on getting your computer set up and then running the StreamCat code in this GitHub repository to generate StreamCat datasets. Full details on the StreamCat project and datasets can be found on the [EPA StreamCat website](https://www.epa.gov/national-aquatic-resource-surveys/streamcat-dataset).
 
-Details on running the StreamCat scripts are described in the [Running-StreamCat-Scripts](https://github.com/USEPA/StreamCat/wiki/2.-Running-StreamCat-Scripts) page on this wiki.
+Details on running the StreamCat scripts are described in the [Running StreamCat Scripts](https://github.com/USEPA/StreamCat/wiki/2.-Running-StreamCat-Scripts) page on this wiki.
 
 ## Getting Started
 Users will need the following programs installed in order to run the code in the StreamCat GitHub repository:
